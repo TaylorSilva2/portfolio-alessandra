@@ -3,7 +3,7 @@ import { MessageCircle, ArrowUpRight, MapPin } from "lucide-react";
 import { FaInstagram } from "react-icons/fa6";
 
 // Preencha quando receber os contatos da cliente.
-const WHATSAPP_NUMBER = "1332323232";
+const WHATSAPP_NUMBER = "+12 99641-8347";
 const INSTAGRAM_URL = "https://www.instagram.com/lelee_mota/";
 
 export default function Contact() {

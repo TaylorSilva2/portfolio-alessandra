@@ -31,4 +31,11 @@ export const gallery: GalleryPhoto[] = [
     alt: "Alessandra em produção de moda",
     category: "Lifestyle",
   },
+ 
+  {
+    id: 6,
+    src: "/images/gallery/look-06.jpg",
+    alt: "Alessandra em produção de moda",
+    category: "Lifestyle",
+  },
 ];

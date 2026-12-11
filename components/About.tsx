@@ -21,7 +21,7 @@ export default function About() {
 
           <div className="relative aspect-[4/5] overflow-hidden rounded-t-[48%] bg-pink">
             <Image
-              src="/images/hero/alessandra-main.jpg"
+              src="/images/gallery/look-05.jpg"
               alt="Alessandra Mota - Modelo de provador"
               fill
               sizes="(max-width: 768px) 90vw, 45vw"
